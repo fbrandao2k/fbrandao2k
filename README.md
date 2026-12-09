@@ -3,6 +3,7 @@
 - 👯 Master Degree in Engineering at CentraleSupélec, part of Université Paris-Saclay, France
 - 🎯 Master and Bachelor Degree in Civil Engineering in Puc-Rio, Brazil
 - ✨Topics of Interest: AI, Computer Vision, Automation, CAD/BIM routines, FEM, Reality Capture, Digital Twin, Cloud, DevOps
+- 🌐 [My portfolio](https://felipe-brandao-portfolio.web.app/)
 - 📫 Some events and webinars I participated: https://linktr.ee/fbrandao2k
 - 📫 My docker container folders: https://hub.docker.com/u/fbrandao2k
 - ✨ Certifications:
