@@ -1,6 +1,7 @@
-## Hi, I'm Felipe 👋
-
-Civil engineer working where engineering software meets applied AI.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/header-light.svg" alt="Felipe da Silva Brandão: civil engineer, engineering software and applied AI. Digital twins, BIM/GIS and computer vision for bridge inspection.">
+</picture>
 
 - 🏢 **Now:** Technical Support Engineer (Americas) at **Bentley Systems**: ProjectWise, MicroStation, OpenRoads Designer, SYNCHRO
 - 🔬 **Research:** PhD at the **University of São Paulo (Poli-USP)**: a BIM/GIS digital twin platform and computer-vision models for bridge inspection
@@ -8,23 +9,13 @@ Civil engineer working where engineering software meets applied AI.
 - 🎓 MSc in Engineering, CentraleSupélec (Université Paris-Saclay) · MSc and BSc in Civil Engineering, PUC-Rio
 - ✨ Interests: AI, computer vision, automation, CAD/BIM, FEM, reality capture, digital twins, cloud, DevOps
 
-<div align="left">
-  <a href="https://felipe-brandao-portfolio.web.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0f1215?style=for-the-badge&logo=firebase&logoColor=3ee0bd" height="35" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/felipesilvabrandao/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35" alt="LinkedIn" />
-  </a>
-  <a href="https://scholar.google.com/citations?user=sHPxeRkAAAAJ" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" height="35" alt="Google Scholar" />
-  </a>
-  <a href="https://www.youtube.com/@Fbrandao2k" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="35" alt="YouTube" />
-  </a>
-  <a href="mailto:fbrandao2k@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email" />
-  </a>
-</div>
+<p>
+<a href="https://felipe-brandao-portfolio.web.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-portfolio-light.svg" alt="Portfolio" height="38"></picture></a>
+<a href="https://www.linkedin.com/in/felipesilvabrandao/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-linkedin-light.svg" alt="LinkedIn" height="38"></picture></a>
+<a href="https://scholar.google.com/citations?user=sHPxeRkAAAAJ"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-scholar-dark.svg"><img src="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-scholar-light.svg" alt="Google Scholar" height="38"></picture></a>
+<a href="https://www.youtube.com/@Fbrandao2k"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-youtube-dark.svg"><img src="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-youtube-light.svg" alt="YouTube" height="38"></picture></a>
+<a href="mailto:fbrandao2k@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/btn-email-light.svg" alt="Email" height="38"></picture></a>
+</p>
 
 ### 🛠️ Selected work
 
