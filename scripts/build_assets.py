@@ -101,7 +101,7 @@ THEMES = {
 
 NAME = "Felipe da Silva Brandão"
 EYEBROW = "CIVIL ENGINEER · ENGINEERING SOFTWARE · APPLIED AI"
-SUBTITLE = "Digital twins, BIM/GIS and computer vision for bridge inspection"
+SUBTITLE = "Digital Twins, BIM/GIS/FEM, Agentic Workflows, and Computer Vision"
 
 BUTTONS = [
     (

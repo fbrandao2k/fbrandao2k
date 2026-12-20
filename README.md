@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/header-light.svg" alt="Felipe da Silva Brandão: civil engineer, engineering software and applied AI. Digital twins, BIM/GIS and computer vision for bridge inspection." width="100%">
+  <img src="https://raw.githubusercontent.com/fbrandao2k/fbrandao2k/main/assets/header-light.svg" alt="Felipe da Silva Brandão: civil engineer, engineering software and applied AI. Digital Twins, BIM/GIS/FEM, Agentic Workflows, and Computer Vision." width="100%">
 </picture>
 
 - **Now** — Technical Support Engineer (Americas) at **Bentley Systems**: ProjectWise, MicroStation, OpenRoads Designer, SYNCHRO
